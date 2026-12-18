@@ -12,11 +12,7 @@
 
 ## Sobre
 
-Sou Digital Operations Analyst II na Capgemini, no Rio de Janeiro, e estudante de Análise e Desenvolvimento de Sistemas. Atuo no suporte N2 e na infraestrutura operacional: hardware, redes, Active Directory, acessos e ambientes corporativos.
-
-Estou construindo minha carreira em cloud computing, com foco em infraestrutura e DevOps. Nos meus projetos, automatizo tarefas repetitivas do dia a dia de TI.
-
----
+Sou Digital Operations Analyst II na Capgemini, no Rio de Janeiro, e estudante de Análise e Desenvolvimento de Sistemas. Atuo no suporte N2 e na infraestrutura: hardware, redes, Active Directory e acessos. Estou construindo minha carreira em cloud, com foco em infraestrutura e DevOps, e nos meus projetos automatizo tarefas repetitivas do dia a dia de TI.
 
 ## Stack
 
@@ -31,8 +27,6 @@ Estou construindo minha carreira em cloud computing, com foco em infraestrutura 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,terraform,ansible" alt="Linux, Docker, Kubernetes, Terraform e Ansible" />
 </p>
-
----
 
 ## Certificações
 
@@ -49,8 +43,6 @@ Estou construindo minha carreira em cloud computing, com foco em infraestrutura 
 </p>
 
 <sub>Clique em uma credencial para validá-la no Credly.</sub>
-
----
 
 ## Contato
 
