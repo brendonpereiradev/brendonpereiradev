@@ -36,8 +36,6 @@ Sou **Digital Operations Analyst II na Capgemini**, no Rio de Janeiro, e estudo 
 |:--|:--|:--|
 | [**Cartucho**](https://github.com/brendonpereiradev/Cartucho) | Manda jogos do PC para o Switch pela rede, com fila que resiste a quedas | Python, PySide6 |
 
-<sub>Hermes e Apogeu ficam em repositórios privados.</sub>
-
 ## Ferramentas
 
 **Uso no trabalho e nos projetos**
