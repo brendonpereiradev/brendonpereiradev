@@ -35,10 +35,6 @@ Sou **Digital Operations Analyst II na Capgemini**, no Rio de Janeiro, e estudo 
 | Projeto | O que faz | Com o quê |
 |:--|:--|:--|
 | [**Cartucho**](https://github.com/brendonpereiradev/Cartucho) | Manda jogos do PC para o Switch pela rede, com fila que resiste a quedas | Python, PySide6 |
-| **Hermes** | Instala impressoras em vários computadores de uma vez e desfaz sozinho se falhar | C#, .NET 10, WPF |
-| **Apogeu** | Bot do Telegram que reúne vagas de turismo e avisa duas vezes por dia | TypeScript, Cloudflare Workers |
-| [**B2M Solutions**](https://b2msolutions.com.br) | Site da empresa em que sou cofundador | HTML, CSS, JavaScript, AWS |
-| [**G.A.S Planos**](https://gasplanos.com.br) | Landing page de planos de saúde | HTML, CSS, JavaScript, AWS |
 
 <sub>Hermes e Apogeu ficam em repositórios privados.</sub>
 
